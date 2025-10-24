@@ -1,0 +1,91 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+/* Styling dasar untuk tombol */
+.pdf-controls button {
+  background-color: #007bff; /* Warna latar biru */
+  color: white; /* Warna teks putih */
+  border: none; /* Hilangkan garis tepi */
+  padding: 8px 16px; /* Beri sedikit ruang di dalam tombol */
+  border-radius: 4px; /* Membuat sudut tombol sedikit melengkung */
+  cursor: pointer; /* Ubah kursor menjadi tangan saat di atas tombol */
+  font-size: 1rem;
+}
+
+/* Style saat kursor berada di atas tombol */
+.pdf-controls button:hover {
+  background-color: #0056b3; /* Warna biru yang sedikit lebih gelap */
+}
+
+/* Style untuk tombol yang dinonaktifkan */
+.pdf-controls button:disabled {
+  background-color: #cccccc; /* Warna abu-abu */
+  cursor: not-allowed; /* Kursor menunjukkan tidak bisa diklik */
+}
+
+
+/* Style untuk Night Mode */
+.night-mode {
+  background-color: #121212; /* Latar belakang abu-abu sangat gelap */
+  color: #e0e0e0; /* Warna teks putih pudar */
+}
+
+/* Membalik warna khusus pada area dokumen PDF */
+.night-mode .pdf-document {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* Menyesuaikan warna tombol di night mode */
+.night-mode button {
+  background-color: #333;
+  color: #e0e0e0;
+  border: 1px solid #555;
+}
+
+.night-mode button:hover {
+  background-color: #555;
+}
+
+.night-mode button:disabled {
+  background-color: #222;
+  color: #666;
+}
